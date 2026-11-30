@@ -6,6 +6,7 @@ body {
   padding: 0;
 }
 
+/* eslint-disable-next-line css/use-baseline -- ::selection is cosmetic and supported across modern browsers */
 ::selection {
   background: #ffb7b7;
 }
