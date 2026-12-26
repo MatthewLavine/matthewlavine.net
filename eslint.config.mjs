@@ -10,7 +10,7 @@ export default defineConfig([
     plugins: { js },
     extends: ["js/recommended"],
   },
-  { files: ["./assets/**/*.js"], languageOptions: { sourceType: "script" } },
+  { files: ["./assets/**/*.js"], languageOptions: { sourceType: "module" } },
   {
     files: ["./assets/**/*.{js,mjs,cjs}"],
     languageOptions: { globals: globals.browser },

@@ -6,12 +6,12 @@
     "type": "git",
     "url": "https://github.com/MatthewLavine/matthewlavine.net.git"
   },
-  "author": "",
+  "author": "Matthew Lavine",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/MatthewLavine/matthewlavine.net/issues"
   },
-  "homepage": "https://github.com/MatthewLavine/matthewlavine.net",
+  "homepage": "https://www.matthewlavine.net",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
