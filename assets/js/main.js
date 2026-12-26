@@ -1,5 +1,5 @@
 (function () {
-  var projects = document.querySelectorAll(".project > a");
+  var projects = document.querySelectorAll(".project > a[data-technologies]");
 
   projects = Array.prototype.slice.call(projects);
 
