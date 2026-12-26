@@ -155,6 +155,12 @@ li {
   padding-left: 15px;
 }
 
+.work .demo-link {
+  font-style: italic;
+  font-size: 12px;
+  margin-left: 4px;
+}
+
 /* Cloud */
 
 .cloud {
