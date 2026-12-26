@@ -1,0 +1,7 @@
+{
+  "name": "matthewlavine-net",
+  "compatibility_date": "2026-12-26",
+  "assets": {
+    "directory": "./dist"
+  }
+}
